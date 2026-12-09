@@ -58,3 +58,10 @@ Ahora quiero que me guies explicando mis errores  cuales serian las mejores mane
 
 
 Ahora continuemos con el css propio ya que logramos terminar con el index.
+
+
+------------------------------------------------------------
+                    QUINTO PROMPT
+------------------------------------------------------------
+
+GUiame a para poder relaizar el PLus con Tailwild, corrigeme guiame y explicame
