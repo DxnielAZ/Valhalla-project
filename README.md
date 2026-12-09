@@ -8,10 +8,10 @@ El objetivo del proyecto es presentar sus servicios, planes de precios, pregunta
 
 ## Información del desarrollador
 
-- Nombre completo: [Tu nombre completo]
-- Clan: [Tu clan]
-- Cohorte: [Tu cohorte]
-- Institución: Riwi
+- Nombre completo:Jose Daniel Rodelo Naizzir
+- Clan: Nakamoto
+- Cohorte: Cohorte 8+
+
 
 ## Enlaces
 
